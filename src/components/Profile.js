@@ -4,8 +4,8 @@ export default function Profile() {
   return (
     <div style={styles.page}>
       <div style={styles.card}>
-        {/* ✅ Pulls image from public/ */}
-        <img src="/profile.png" alt="Profile" style={styles.image} />
+        {/* ✅ Works locally and on GitHub Pages */}
+        <img src={`${process.env.PUBLIC_URL}/profile.png`} alt="Profile" style={styles.image} />
 
         <h1 style={styles.title}>Hi, I'm Vaishnavi Patil</h1>
         <p style={styles.subtitle}>
